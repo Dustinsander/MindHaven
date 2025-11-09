@@ -1,0 +1,128 @@
+ion-content {
+  --background: #0F1015;
+}
+
+// Header Section
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 20px;
+
+  .logo-section {
+    text-align: center;
+
+    .login-icon {
+      font-size: 64px;
+      color: white;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0 0 8px 0;
+      color: white;
+    }
+  }
+}
+
+// Container and Cards
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: calc(100% - 120px);
+  padding: 20px;
+
+  .card {
+    background-color: #1A1B20;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+
+    .card-title {
+      color: white;
+      margin-bottom: 15px;
+    }
+
+    ion-button.primary-button {
+      width: 200px;
+      height: 45px;
+      --border-radius: 25px;
+      font-size: 16px;
+      --background: #263D39;
+      --background-hover: #1F2E2A;
+      --background-activated: #192522;
+      --background-focused: #263D39;
+      --ripple-color: transparent;
+      color: white;
+    }
+  }
+
+  // Third Card
+  .third-card {
+    background-color: #1A1B20;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 350px;
+
+    .icon-row {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      ion-button.primary-button {
+        width: 90px;
+        height: 90px;
+        --border-radius: 15px;
+        --background: #263D39;
+        --background-hover: #1F2E2A;
+        --background-activated: #192522;
+        --background-focused: #263D39;
+        --ripple-color: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .icon-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+
+          .icon {
+            color: white;
+            font-size: 24px;
+          }
+
+          .icon-label {
+            color: white;
+            margin-top: 5px;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Optional: make buttons adjust on smaller screens
+@media (max-width: 400px) {
+  .container {
+    .card ion-button.primary-button {
+      width: 160px;
+      height: 40px;
+    }
+
+    .third-card ion-button.primary-button {
+      width: 80px;
+      height: 80px;
+    }
+  }
+}

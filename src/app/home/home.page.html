@@ -1,0 +1,47 @@
+<ion-content [fullscreen]="true" class="ion-padding" >
+  <div class="login-container">
+    <div class="logo-section">
+      <ion-icon name="cloud" class="login-icon"></ion-icon>
+      <h1>MindHaven</h1>
+      <h2>Log In</h2>
+    </div>
+
+    <form (ngSubmit)="onLogin()" class="login-form">
+      <div class="input-group">
+        <ion-label class="input-label">Email</ion-label>
+        <ion-item class="input-item">
+          <ion-input
+            type="email"
+            [(ngModel)]="email"
+            name="email"
+            required
+            email
+            placeholder="Enter your email">
+          </ion-input>
+        </ion-item>
+      </div>
+
+      <div class="input-group">
+        <ion-label class="input-label">Password</ion-label>
+        <ion-item class="input-item">
+          <ion-input
+            type="password"
+            [(ngModel)]="password"
+            name="password"
+            required
+            minlength="6"
+            placeholder="Enter your password">
+          </ion-input>
+        </ion-item>
+      </div>
+
+      <ion-button
+        type="submit"
+        expand="block"
+        class="login-button"
+        [disabled]="!isFormValid()">
+        Log in
+      </ion-button>
+    </form>
+  </div>
+</ion-content>
